@@ -95,3 +95,40 @@ aside a:hover{color:#ffdf98;text-decoration:underline}aside label{display:none}
  .section ul{grid-template-columns:1fr}.section{margin-bottom:2rem}.compose{padding:1rem}.foot{justify-content:start}.foot a{margin-left:auto}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.top-actions{display:flex;align-items:center;gap:.55rem}
+.delivery-link{display:inline-flex;align-items:center;justify-content:center;min-height:38px;border-radius:99px;padding:.56rem 1rem;background:var(--red);color:var(--milk);font-weight:bold;text-decoration:none}
+.delivery-link:hover,#open-order:enabled:hover{background:#83281d}
+#delivery{scroll-margin-top:.5rem;background:#f2dfb7;border-top:5px double #a8885c}
+.delivery-layout{display:grid;grid-template-columns:.85fr 1.2fr;gap:clamp(1.5rem,7vw,6rem);align-items:start;padding-block:3rem}
+.delivery-intro .eyebrow{justify-content:flex-start}
+.delivery-intro h2{font:bold italic clamp(3rem,5.8vw,5.25rem)/.98 Georgia,serif;letter-spacing:-.064em;color:var(--teal);margin:.17em 0}
+.delivery-intro h2 span{color:var(--red)}.delivery-intro p:not(.eyebrow){line-height:1.55}.delivery-phone{font-weight:bold;color:var(--teal)}
+.order-ticket{padding:clamp(1rem,2vw,1.5rem);border:1px solid var(--rule);border-top:5px solid var(--red);border-radius:7px;background:var(--milk);box-shadow:4px 5px 0 #c7ae81;color:var(--ink);min-width:0}
+.order-ticket label{font-weight:700;color:var(--teal);display:block}
+.order-ticket input,.order-ticket select,.order-ticket textarea{width:100%;font:inherit;color:var(--ink);border:1px solid #ad9879;border-radius:4px;background:#fffef9;padding:.6rem;min-width:0}
+.order-ticket textarea{min-height:4.2rem}
+.order-ticket button{cursor:pointer;font:inherit;font-weight:bold;border-radius:5px}
+.order-ticket :is(button,input):focus-visible{outline:3px solid #dc7924;outline-offset:2px}
+.picker-row{display:grid;grid-template-columns:minmax(0,1fr) 3.8rem auto;gap:.5rem;align-items:end;margin-top:.35rem}
+.picker-row select,.picker-row input,.add-item{height:44px}
+.quantity{font-size:.85rem}.quantity input{display:block;margin-top:.15rem;font-size:1rem}
+.add-item{border:0;background:var(--teal);color:var(--milk);padding:0 .95rem}
+.order-lines{border-block:2px dashed #c4ab82;margin:1.15rem 0;padding:1rem 0}
+.order-lines h3{font:bold italic 1.55rem Georgia,serif;color:var(--red);margin:0}
+.order-lines ul{list-style:none;padding:0;margin:0}
+.order-lines li{padding:.65rem 0;border-bottom:1px solid #deccae;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.35rem .75rem;align-items:start}
+.order-lines li span{display:block;font-size:.85rem;color:#5b584d;margin-top:.2rem}
+.order-lines li b{text-align:right;color:var(--teal)}
+.order-lines li button{font-size:.85rem;color:var(--red);border:0;padding:.3rem 0;background:none;text-decoration:underline;justify-self:start}
+#empty-order,#unpriced{margin:.5rem 0 0;color:#5b584d;font-size:.94rem}
+#subtotal-row:not([hidden]){display:flex;justify-content:space-between;margin:.9rem 0 0;gap:1rem}
+#delivery-form{display:grid;gap:.4rem}
+#delivery-form label:not(:first-child){margin-top:.35rem}
+#delivery-form label small{font-weight:normal}
+#open-order{border:0;background:var(--red);color:var(--milk);padding:.75rem;margin-top:.6rem}
+#open-order:disabled{opacity:.55;cursor:default}
+#delivery-form>small{line-height:1.4;color:#514e46}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:780px){.delivery-layout{grid-template-columns:1fr;gap:1rem;padding-block:2rem}.top-actions{gap:.35rem}.delivery-link{font-size:.92rem;padding:.43rem .78rem}.delivery-intro h2{font-size:3.3rem}}
+@media(max-width:540px){.top-actions{gap:.3rem}.top{gap:.35rem}.top img{width:clamp(76px,25vw,112px)}.top-actions a{font-size:.84rem;padding:.45rem .55rem}.top-actions .review-link span{display:none}.delivery-intro h2{font-size:2.85rem}.picker-row{grid-template-columns:minmax(0,1fr) 3rem auto;gap:.35rem}.order-ticket select{font-size:1rem;padding-left:.3rem}.add-item{padding:0 .65rem}}
